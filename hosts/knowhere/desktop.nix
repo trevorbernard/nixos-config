@@ -124,13 +124,4 @@
       }
     ];
   };
-
-  # Only settings the GDM greeter must also see belong here; it doesn't read
-  # the user dconf profile above.
-  services.desktopManager.gnome.extraGSettingsOverrides = ''
-    # Fractional scales in monitors.xml only apply in logical layout mode,
-    # which the greeter doesn't get without scale-monitor-framebuffer.
-    [org.gnome.mutter]
-    experimental-features=['scale-monitor-framebuffer', 'xwayland-native-scaling']
-  '';
 }
