@@ -21,7 +21,6 @@ Not covered here:
 - `claude-code-overlay`: use the update-claude-overlay skill.
 - `nixpkgs`, `nixpkgs-unstable`, `nix-darwin`: whole-system updates. Only on an
   explicit ask, with `nix flake update <name>`.
-- Packages under `pkgs/`: use the update-local-packages skill.
 
 ## Tag-pinned inputs
 
