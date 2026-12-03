@@ -19,10 +19,7 @@
   };
 
   config = {
-    my.aspellDicts = [
-      "en"
-      "en-computers"
-    ];
+    my.aspellDicts = [ "en" ];
 
     environment.systemPackages = [
       (pkgs.aspellWithDicts (dicts: map (name: dicts.${name}) (lib.unique config.my.aspellDicts)))

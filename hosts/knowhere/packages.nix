@@ -1,13 +1,10 @@
 { pkgs, ... }:
 {
   my.unfreePackages = [
-    "aspell-dict-en-science"
     "nvidia-settings"
     "nvidia-x11"
     "terraform"
   ];
-
-  my.aspellDicts = [ "en-science" ];
 
   # Sets NH_FLAKE, so `nh os switch` works from any directory. nh.clean stays
   # off: modules/shared/nix.nix already schedules nix.gc.
