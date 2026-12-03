@@ -4,12 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
-    # atuin 18.19.0 needs rustc >= 1.97 and nixos-26.05 ships 1.95, so the bump
-    # can't be backported there. Pull just atuin from unstable, where Hydra has
-    # already built it; deliberately not following nixpkgs, since that would
-    # drag the too-old rustc back in.
-    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
-
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -61,7 +55,6 @@
     {
       self,
       nixpkgs,
-      nixpkgs-unstable,
       nix-darwin,
       termcopy,
       tumbler,
@@ -105,9 +98,6 @@
           tumbler = tumbler.packages.${final.stdenv.hostPlatform.system}.default;
           hunk = hunk.packages.${final.stdenv.hostPlatform.system}.default;
           tuicr = tuicr.packages.${final.stdenv.hostPlatform.system}.default;
-        })
-        (final: _: {
-          inherit (nixpkgs-unstable.legacyPackages.${final.stdenv.hostPlatform.system}) atuin mcp-nixos;
         })
         (final: _: {
           cli-microsoft365 = final.callPackage ./pkgs/cli-microsoft365 { };

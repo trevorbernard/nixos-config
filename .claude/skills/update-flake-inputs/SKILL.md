@@ -19,7 +19,7 @@ nix-index-database.
 Not covered here:
 
 - `claude-code-overlay`: use the update-claude-overlay skill.
-- `nixpkgs`, `nixpkgs-unstable`, `nix-darwin`: whole-system updates. Only on an
+- `nixpkgs`, `nix-darwin`: whole-system updates. Only on an
   explicit ask, with `nix flake update <name>`.
 
 ## Tag-pinned inputs
@@ -59,10 +59,10 @@ Not covered here:
    ```
 
    Every one of these inputs follows this flake's nixpkgs. If the new release
-   needs a newer toolchain than nixos-26.05 ships (typically a rustc version
+   needs a newer toolchain than that nixpkgs ships (typically a rustc version
    error), do not drop the `follows` or pull from unstable on your own. Revert
    with `git checkout flake.nix flake.lock`, report the error, and let the
-   user decide. The atuin comment in flake.nix is the precedent.
+   user decide.
 
 4. Commit flake.nix and flake.lock, one commit per input, version without the
    leading `v`:
