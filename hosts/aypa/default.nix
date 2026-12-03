@@ -17,7 +17,6 @@
     awscli2
     azure-cli
     cli-microsoft365
-    fabric-cli
     knip
     neovim
     terraform
