@@ -8,7 +8,7 @@
   options.my.aspellDicts = lib.mkOption {
     type = lib.types.listOf lib.types.str;
     default = [ ];
-    example = [ "en-science" ];
+    example = [ "fr" ];
     description = ''
       Attribute names (as found in pkgs.aspellDicts) to build the shared
       aspell wrapper from. Definitions merge across modules, so hosts append
