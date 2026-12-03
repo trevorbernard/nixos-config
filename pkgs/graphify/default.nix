@@ -19,13 +19,6 @@ python3Packages.buildPythonApplication rec {
     hash = "sha256-aetctgYZg/fIrSyG3aCg5H4wX41WWk+C50TzOuv7UzM=";
   };
 
-  # nixos-26.05 ships setuptools 80; the >=83 floor is not needed to build
-  # (the PEP 639 license fields it uses work from 77).
-  postPatch = ''
-    substituteInPlace pyproject.toml \
-      --replace-fail '"setuptools>=83.0.0"' '"setuptools"'
-  '';
-
   build-system = [ python3Packages.setuptools ];
 
   dependencies =
