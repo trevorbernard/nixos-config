@@ -31,7 +31,6 @@ in
       (graphify.override { inherit (cfg) withOpenai; })
       htop
       hunk
-      leaf-markdown-viewer
       libtool
       magic-wormhole
       mcp-nixos

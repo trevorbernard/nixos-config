@@ -114,7 +114,6 @@
           fabric-cli = final.callPackage ./pkgs/fabric-cli { };
           graphify = final.callPackage ./pkgs/graphify { };
           knip = final.callPackage ./pkgs/knip { };
-          leaf-markdown-viewer = final.callPackage ./pkgs/leaf-markdown-viewer { };
           openspec = final.callPackage ./pkgs/openspec { };
           pencil-cli = final.callPackage ./pkgs/pencil-cli { };
           secretspec = final.callPackage ./pkgs/secretspec { };
@@ -158,7 +157,6 @@
             fabric-cli
             graphify
             knip
-            leaf-markdown-viewer
             openspec
             secretspec
             ;
