@@ -6,6 +6,10 @@
 
   my.graphify.withOpenai = true;
 
+  # bombadil only auto-detects Chrome/Chromium; point it at the Brave cask
+  # from modules/darwin.
+  environment.variables.CHROME = "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser";
+
   my.unfreePackages = [
     "1password-cli"
     "sonarqube-cli"
@@ -16,6 +20,7 @@
     _1password-cli
     awscli2
     azure-cli
+    bombadil
     cli-microsoft365
     knip
     neovim

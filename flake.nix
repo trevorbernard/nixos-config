@@ -34,6 +34,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    bombadil = {
+      url = "github:antithesishq/bombadil/v0.8.1";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Pre-release: pkgs.superlogical.com needs the token in /etc/nix/netrc
     # (machine pkgs.superlogical.com login rex password TOKEN). stable has no
     # release yet, so track preview.
@@ -61,6 +66,7 @@
       hunk,
       claude-code-overlay,
       tuicr,
+      bombadil,
       rex,
       nix-index-database,
       ...
@@ -98,6 +104,14 @@
           tumbler = tumbler.packages.${final.stdenv.hostPlatform.system}.default;
           hunk = hunk.packages.${final.stdenv.hostPlatform.system}.default;
           tuicr = tuicr.packages.${final.stdenv.hostPlatform.system}.default;
+          # bombadil's Cargo.lock pins wasm-bindgen 0.2.121 and trunk refuses any
+          # other CLI version; nixpkgs' default wasm-bindgen-cli is newer. Bump
+          # the attr alongside the bombadil tag.
+          bombadil = bombadil.packages.${final.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
+            nativeBuildInputs = map (
+              p: if nixpkgs.lib.getName p == "wasm-bindgen-cli" then final.wasm-bindgen-cli_0_2_121 else p
+            ) old.nativeBuildInputs;
+          });
         })
         (final: _: {
           cli-microsoft365 = final.callPackage ./pkgs/cli-microsoft365 { };
