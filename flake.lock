@@ -353,6 +353,27 @@
         "url": "https://pkgs.superlogical.com/rex/nix/preview.tar.gz"
       }
     },
+    "rex-markdown": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay_2"
+      },
+      "locked": {
+        "lastModified": 1797626061,
+        "narHash": "sha256-Yd9x55CiHx3YOKWMcrZ4iKxyA3f+MswimWTD/dY+dwY=",
+        "owner": "trevorbernard",
+        "repo": "rex-markdown",
+        "rev": "108ef1720a869234107bb8f7f4f2efcfc2ad5543",
+        "type": "github"
+      },
+      "original": {
+        "owner": "trevorbernard",
+        "repo": "rex-markdown",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "bombadil": "bombadil",
@@ -362,6 +383,7 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "rex": "rex",
+        "rex-markdown": "rex-markdown",
         "termcopy": "termcopy",
         "tuicr": "tuicr",
         "tumbler": "tumbler"
@@ -408,6 +430,27 @@
     "rust-overlay_2": {
       "inputs": {
         "nixpkgs": [
+          "rex-markdown",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797580610,
+        "narHash": "sha256-yTvztENzFoHl44aZNdsOdNxVQ5RQfOhcO7C7+hGAviA=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "7fa794cf6ea35b7d64455be9972fdd967d5748d5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_3": {
+      "inputs": {
+        "nixpkgs": [
           "termcopy",
           "nixpkgs"
         ]
@@ -426,7 +469,7 @@
         "type": "github"
       }
     },
-    "rust-overlay_3": {
+    "rust-overlay_4": {
       "inputs": {
         "nixpkgs": [
           "tumbler",
@@ -513,7 +556,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay_2"
+        "rust-overlay": "rust-overlay_3"
       },
       "locked": {
         "lastModified": 1783301525,
@@ -580,7 +623,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay_3"
+        "rust-overlay": "rust-overlay_4"
       },
       "locked": {
         "lastModified": 1780758938,

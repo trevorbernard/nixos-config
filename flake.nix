@@ -19,6 +19,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    rex-markdown = {
+      url = "github:trevorbernard/rex-markdown";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     hunk = {
       url = "github:modem-dev/hunk/v0.25.0";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -63,6 +68,7 @@
       nix-darwin,
       termcopy,
       tumbler,
+      rex-markdown,
       hunk,
       claude-code-overlay,
       tuicr,
@@ -102,6 +108,7 @@
         (final: _: {
           termcopy = termcopy.packages.${final.stdenv.hostPlatform.system}.default;
           tumbler = tumbler.packages.${final.stdenv.hostPlatform.system}.default;
+          rex-markdown = rex-markdown.packages.${final.stdenv.hostPlatform.system}.default;
           hunk = hunk.packages.${final.stdenv.hostPlatform.system}.default;
           tuicr = tuicr.packages.${final.stdenv.hostPlatform.system}.default;
           # bombadil's Cargo.lock pins wasm-bindgen 0.2.121 and trunk refuses any
