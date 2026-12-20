@@ -61,11 +61,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797462060,
-        "narHash": "sha256-eze3VkArb2/kyptFns19McBNQYFxx/B8WlGt4ShGALk=",
+        "lastModified": 1797627656,
+        "narHash": "sha256-f1y6h4bf14d5NWDjZH4wmFc3UEvhcX0rBP8GyOKpcFY=",
         "owner": "ryoppippi",
         "repo": "claude-code-overlay",
-        "rev": "c0539e7003274ffdb38fc6aa4021572044667005",
+        "rev": "f1f389bd786dd5e2c55a831d2cb5a59bccdf80be",
         "type": "github"
       },
       "original": {
@@ -343,10 +343,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796935506,
-        "narHash": "sha256-M6RANj+VTNUV5P/5BIFDahdx171w+xE950YdiRdEGyg=",
+        "lastModified": 1797627953,
+        "narHash": "sha256-/86O/h8IqboZ6yY7YAqnEbWsnFx9L4wj4vID86+ePfE=",
         "type": "tarball",
-        "url": "https://pkgs.superlogical.com/rex/nix/preview/1.0.2-preview.3.tar.gz"
+        "url": "https://pkgs.superlogical.com/rex/nix/preview/1.1.0-preview.1.tar.gz"
       },
       "original": {
         "type": "tarball",
