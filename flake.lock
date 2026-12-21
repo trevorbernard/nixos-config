@@ -361,11 +361,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1797802232,
-        "narHash": "sha256-iZg5gxl7fA19YoVa3GpD85H7DSqkXZ3FqjQuMZuBU54=",
+        "lastModified": 1797867350,
+        "narHash": "sha256-UZfBom3cY59TbNFHfFJF0grEK/h+61WPuTMpShr0b7c=",
         "owner": "trevorbernard",
         "repo": "rex-markdown",
-        "rev": "321cee193d3d64cf6468e7bf0f4f5eb47317d66c",
+        "rev": "2f12522415852e0ddce2796aac25b49ca6934ed2",
         "type": "github"
       },
       "original": {
