@@ -89,6 +89,25 @@
         "type": "github"
       }
     },
+    "deuces": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "rust-overlay": "rust-overlay_2"
+      },
+      "locked": {
+        "lastModified": 1798320802,
+        "narHash": "sha256-kIXXaerPFPxcFjzGm4k4zalejsU++/yTkXifsMbWLiE=",
+        "ref": "refs/heads/main",
+        "rev": "7d01255fa4816ba9fd80b316ad951ad8e00546ac",
+        "revCount": 10,
+        "type": "git",
+        "url": "ssh://git@github.com/trevorbernard/deuces"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/trevorbernard/deuces"
+      }
+    },
     "fenix": {
       "inputs": {
         "nixpkgs": [
@@ -307,16 +326,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796208495,
-        "narHash": "sha256-G8xrdE/SekvMGFcFUBT6yRhWtfuewfq9tCb70HiSy3k=",
+        "lastModified": 1798252241,
+        "narHash": "sha256-Nnh3DS/G8vMzzA7QwroU6CWYIKMqugCUtP8gvPqAp/4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+        "rev": "91b1927140d224c4979590510998f3f2b144ba91",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.11",
+        "ref": "nixos-26.11-small",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -333,6 +352,22 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1796208495,
+        "narHash": "sha256-G8xrdE/SekvMGFcFUBT6yRhWtfuewfq9tCb70HiSy3k=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -358,7 +393,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay_2"
+        "rust-overlay": "rust-overlay_3"
       },
       "locked": {
         "lastModified": 1798303835,
@@ -378,10 +413,11 @@
       "inputs": {
         "bombadil": "bombadil",
         "claude-code-overlay": "claude-code-overlay",
+        "deuces": "deuces",
         "hunk": "hunk",
         "nix-darwin": "nix-darwin",
         "nix-index-database": "nix-index-database",
-        "nixpkgs": "nixpkgs",
+        "nixpkgs": "nixpkgs_2",
         "rex": "rex",
         "rex-markdown": "rex-markdown",
         "termcopy": "termcopy",
@@ -430,6 +466,27 @@
     "rust-overlay_2": {
       "inputs": {
         "nixpkgs": [
+          "deuces",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798273644,
+        "narHash": "sha256-oU9IMC79Amgv5Jl6PtP6srMdS56c/ApC9rKzVBIEIxg=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "88bc42d9c5909c2ef279c8231f6f128805dae3a8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_3": {
+      "inputs": {
+        "nixpkgs": [
           "rex-markdown",
           "nixpkgs"
         ]
@@ -448,7 +505,7 @@
         "type": "github"
       }
     },
-    "rust-overlay_3": {
+    "rust-overlay_4": {
       "inputs": {
         "nixpkgs": [
           "termcopy",
@@ -469,7 +526,7 @@
         "type": "github"
       }
     },
-    "rust-overlay_4": {
+    "rust-overlay_5": {
       "inputs": {
         "nixpkgs": [
           "tumbler",
@@ -556,7 +613,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay_3"
+        "rust-overlay": "rust-overlay_4"
       },
       "locked": {
         "lastModified": 1783301525,
@@ -623,7 +680,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay_4"
+        "rust-overlay": "rust-overlay_5"
       },
       "locked": {
         "lastModified": 1780758938,

@@ -22,6 +22,13 @@
     tailscaleServe.enable = true;
   };
 
+  # Public at wss://knowhere.tailb5107e.ts.net/ws.
+  services.deuces = {
+    enable = true;
+    rngGroup = "hwrng";
+    funnel.enable = true;
+  };
+
   programs.gnupg.agent = {
     enable = true;
     enableSSHSupport = true;

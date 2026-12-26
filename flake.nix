@@ -52,6 +52,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    deuces.url = "git+ssh://git@github.com/trevorbernard/deuces";
+
     # Prebuilt nix-index database for comma and the command-not-found hook.
     # Regenerated weekly upstream with no release tags, so it tracks the
     # default branch.
@@ -74,6 +76,7 @@
       tuicr,
       bombadil,
       rex,
+      deuces,
       nix-index-database,
       ...
     }:
@@ -137,6 +140,7 @@
         modules = [
           { nixpkgs.overlays = [ self.overlays.default ]; }
           rex.nixosModules.default
+          deuces.nixosModules.default
           nix-index-database.nixosModules.default
           ./hosts/knowhere/default.nix
         ];
