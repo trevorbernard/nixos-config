@@ -34,11 +34,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    tuicr = {
-      url = "github:agavra/tuicr/v0.29.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     bombadil = {
       url = "github:antithesishq/bombadil/v0.8.1";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -73,7 +68,6 @@
       rex-markdown,
       hunk,
       claude-code-overlay,
-      tuicr,
       bombadil,
       rex,
       deuces,
@@ -111,7 +105,6 @@
           tumbler = tumbler.packages.${final.stdenv.hostPlatform.system}.default;
           rex-markdown = rex-markdown.packages.${final.stdenv.hostPlatform.system}.default;
           hunk = hunk.packages.${final.stdenv.hostPlatform.system}.default;
-          tuicr = tuicr.packages.${final.stdenv.hostPlatform.system}.default;
           # bombadil's Cargo.lock pins wasm-bindgen 0.2.121 and trunk refuses any
           # other CLI version; nixpkgs' default wasm-bindgen-cli is newer. Bump
           # the attr alongside the bombadil tag.
