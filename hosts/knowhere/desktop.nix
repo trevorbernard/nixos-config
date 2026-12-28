@@ -35,6 +35,8 @@
   environment.etc."xdg/monitors.xml".source = ./monitors.xml;
 
   services.desktopManager.gnome.enable = true;
+  # Pulls in Apache httpd for WebDAV file sharing
+  services.gnome.gnome-user-share.enable = false;
 
   # Unused stock apps; Brave and Ghostty replace Epiphany and Console.
   environment.gnome.excludePackages = with pkgs; [
