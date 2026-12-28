@@ -28,6 +28,16 @@
     rngGroup = "hwrng";
     funnel.enable = true;
   };
+  # Both units edit tailscaled's one serve config, and tailscale rejects
+  # concurrent edits with "etag mismatch". Ordering runs them one at a time;
+  # the restart covers a clash with any other client.
+  systemd.services.deuces-funnel = {
+    after = [ "rex-tailscale-serve.service" ];
+    serviceConfig = {
+      Restart = "on-failure";
+      RestartSec = 5;
+    };
+  };
 
   programs.gnupg.agent = {
     enable = true;
