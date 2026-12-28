@@ -104,8 +104,6 @@
       forEachSystem = f: nixpkgs.lib.genAttrs supportedSystems (system: f (pkgsFor system));
     in
     {
-      # Single source of truth for every package this flake adds to nixpkgs, so
-      # hosts and the `packages` output can never define one differently.
       overlays.default = nixpkgs.lib.composeManyExtensions [
         claude-code-overlay.overlays.default
         (final: _: {
@@ -162,8 +160,6 @@
         ];
       };
 
-      # pencil-cli and sonarqube-cli are macOS-only binaries, so they are absent
-      # on Linux rather than present-and-unbuildable.
       packages = forEachSystem (
         pkgs:
         {

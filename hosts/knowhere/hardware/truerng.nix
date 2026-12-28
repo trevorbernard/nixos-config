@@ -28,7 +28,6 @@
 
     description = "Hardware RNG Entropy Gatherer Daemon";
 
-    # Feed the pool as early in boot as possible.
     unitConfig.DefaultDependencies = false;
 
     serviceConfig = {

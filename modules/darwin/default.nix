@@ -20,13 +20,8 @@
     ];
   };
 
-  # Registers the Nix zsh in /etc/shells so it is a valid chsh target, matching
-  # what knowhere does.
   environment.shells = [ pkgs.zsh ];
 
-  # programs.zsh.enable already defaults to true here. These are the flat
-  # spellings of the flags knowhere sets as autosuggestions.enable and
-  # syntaxHighlighting.enable; nix-darwin has not adopted the nested form.
   programs.zsh = {
     enableAutosuggestions = true;
     enableSyntaxHighlighting = true;

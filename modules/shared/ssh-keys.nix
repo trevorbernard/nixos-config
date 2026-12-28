@@ -1,5 +1,3 @@
-# Trevor's SSH public keys, referenced by host configs so the lists in
-# users.nix and git-server.nix can't silently drift apart.
 {
   gmail = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILXxbj3QvMLNgvuXvt6xHZKb0Jq/Czy71ROzer2UBNB8 trevor.bernard@gmail.com";
   pm = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPt+TYVbgsasgfQFlMonpqw5YBHozhKAvyO4oFrwEimt trevor.bernard@pm.me";

@@ -18,8 +18,6 @@ in
 
     environment.variables.EDITOR = "emacs";
 
-    # rex-markdown's Rex action (markdown.lua) and Claude Code plugin, at
-    # /run/current-system/sw/share/rex-markdown.
     environment.pathsToLink = [ "/share/rex-markdown" ];
 
     environment.systemPackages = with pkgs; [

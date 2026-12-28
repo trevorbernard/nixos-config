@@ -38,7 +38,6 @@
   # Pulls in Apache httpd for WebDAV file sharing
   services.gnome.gnome-user-share.enable = false;
 
-  # Unused stock apps; Brave and Ghostty replace Epiphany and Console.
   environment.gnome.excludePackages = with pkgs; [
     decibels
     epiphany
@@ -65,7 +64,6 @@
     package = config.boot.kernelPackages.nvidiaPackages.stable;
   };
 
-  # jetbrains-mono comes from modules/shared/fonts.nix; these are desktop-only.
   fonts.packages = with pkgs; [
     cantarell-fonts
     fira-code
@@ -92,7 +90,6 @@
         settings = {
           "org/gnome/desktop/interface" = {
             color-scheme = "prefer-dark";
-            # adw-gtk3 itself is installed in users.nix.
             gtk-theme = "adw-gtk3-dark";
             gtk-key-theme = "Emacs";
             font-name = "Cantarell 12";
@@ -117,8 +114,6 @@
               "apps-menu@gnome-shell-extensions.gcampax.github.com"
             ];
           };
-          # Sleep targets are masked in services.nix; this stops GNOME from
-          # trying anyway.
           "org/gnome/settings-daemon/plugins/power" = {
             sleep-inactive-ac-type = "nothing";
           };
