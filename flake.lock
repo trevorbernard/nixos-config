@@ -95,11 +95,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1798475762,
-        "narHash": "sha256-GjpJf67QR1G0WWEpw6Dne+n5KJX9/OoLfnS3ARDMmTk=",
+        "lastModified": 1798640512,
+        "narHash": "sha256-ZbxAJCVPWhfHHSOu8OMILeD2H1QlHIPNFhgYCQY6tcQ=",
         "ref": "refs/heads/main",
-        "rev": "17c35db977ded79047c35bda7f0d29f7d779b984",
-        "revCount": 41,
+        "rev": "ef644a537501073c51460c573bd6bc52de462aa3",
+        "revCount": 59,
         "type": "git",
         "url": "ssh://git@github.com/trevorbernard/deuces"
       },
